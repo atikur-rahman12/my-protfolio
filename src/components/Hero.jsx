@@ -44,7 +44,7 @@ export default function Hero() {
   const phoneNumber = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER;
 
   const message =
-    "Hello Atikur, I visited your portfolio and want to connect with you.";
+    "Hello Atikur , I visited your portfolio and want to connect with you.";
 
   const whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
     message,

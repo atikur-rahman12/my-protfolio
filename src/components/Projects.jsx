@@ -6,11 +6,31 @@ import Image from "next/image";
 import KeenKeeper from "@/assets/keenkeeper.png";
 import HireLoop from "@/assets/hireloop.png";
 import DocAppoint from "@/assets/docappoint.png";
-import DigiTools from "@/assets/DigiTools.png";
-// import IssuesTracker from "@/assets/issues.png";
+import Startup from "@/assets/startup.png";
 import { FaGithub } from "react-icons/fa";
 
 const projects = [
+  {
+    title: "StartupForge – Startup Team Builder Platform",
+    tags: [
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Better Auth",
+      "JWT",
+      "Stripe",
+      "Tailwind CSS",
+      "RBAC",
+      "REST API",
+      "Framer Motion",
+    ],
+    description:
+      "StartupForge is a full-stack startup collaboration platform that connects startup founders with talented collaborators such as developers, designers, and marketers. Founders can create startup profiles, post team opportunities, review applications, and manage recruitment. Collaborators can browse startups, apply for roles, track application status, and maintain professional profiles. The platform includes secure authentication with Better Auth and JWT, role-based dashboards (Founder, Collaborator, Admin), Stripe payment integration for premium founder features, MongoDB database management, server-side pagination, search and filtering, and a fully responsive modern UI built with React and Node.js.",
+    image: Startup,
+    github: "https://github.com/atikur-rahman12/startup-team-builder-platform",
+    live: "https://startup-team-builder-platform.vercel.app",
+  },
   {
     title: "HireLoop – Job Hunting Portal",
     tags: [
@@ -44,15 +64,6 @@ const projects = [
     image: KeenKeeper,
     github: "https://github.com/atikur-rahman12/my-7th-assignment",
     live: "https://keen-keeper-eight-delta.vercel.app",
-  },
-  {
-    title: "DigiTools",
-    tags: ["React JS", "Tailwind CSS", "JavaScript", "API", "Version Control"],
-    description:
-      "DigiTools is a modern all-in-one digital platform that provides premium AI-powered tools, design assets, templates, and productivity software in a single place. Designed to supercharge your digital workflow, DigiTools helps freelancers, designers, marketers, and creators work faster and more efficiently. With a sleek, dark-themed interface and intuitive user experience, users can easily explore and access high-quality AI tools and resources to boost their productivity and creativity.",
-    image: DigiTools,
-    github: "https://github.com/atikur-rahman12/my-6th-assignment",
-    live: "https://digi-tools-beta.vercel.app",
   },
 ];
 
